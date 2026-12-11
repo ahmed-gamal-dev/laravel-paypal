@@ -1,0 +1,14 @@
+/vendor/
+/composer.lock
+._*
+/.env
+/.env.*
+!/.env.example
+/.phpunit.cache/
+/.phpunit.result.cache
+/.phpunit-watcher.yml
+/.phpunit-watcher.yaml
+/.phpunit-watcher.json
+/.DS_Store
+/_workbench/
+/workbench/

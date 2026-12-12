@@ -6,20 +6,8 @@ Requires PHP 8.2 or newer and Laravel 11 or 12. It uses Laravel's HTTP client an
 
 ## Installation
 
-This repository is a source checkout; a registry release is not assumed. For local integration, add a Composer path repository in your application's `composer.json`:
-
-```json
-{
-    "repositories": [
-        {"type": "path", "url": "/path/to/laravel-paypal"}
-    ]
-}
-```
-
-Then install and publish the configuration:
-
 ```sh
-composer require ahmedgamal/laravel-paypal:@dev
+composer require ahmedgamal/laravel-paypal
 php artisan vendor:publish --tag=paypal-config
 ```
 

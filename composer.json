@@ -3,6 +3,27 @@
     "description": "Typed PayPal REST orders, captures, refunds and verified webhooks for Laravel.",
     "type": "library",
     "license": "MIT",
+    "keywords": [
+        "laravel",
+        "paypal",
+        "payments",
+        "orders",
+        "refunds",
+        "webhooks",
+        "php"
+    ],
+    "authors": [
+        {
+            "name": "Ahmed Gamal",
+            "homepage": "https://github.com/ahmed-gamal-dev",
+            "role": "Developer"
+        }
+    ],
+    "homepage": "https://github.com/ahmed-gamal-dev/laravel-paypal",
+    "support": {
+        "issues": "https://github.com/ahmed-gamal-dev/laravel-paypal/issues",
+        "source": "https://github.com/ahmed-gamal-dev/laravel-paypal"
+    },
     "require": {
         "php": "^8.2",
         "illuminate/cache": "^11.0|^12.0|^13.0",
@@ -39,10 +60,7 @@
     },
     "config": {
         "sort-packages": true,
-        "preferred-install": "dist",
-        "platform": {
-            "php": "8.2.0"
-        }
+        "preferred-install": "dist"
     },
     "minimum-stability": "stable",
     "prefer-stable": true
